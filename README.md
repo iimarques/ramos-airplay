@@ -1,3 +1,23 @@
+# RAMOS AIR PLAY
+
+Receptor AirPlay para Android TV: duplica la pantalla de tu iPhone, iPad o Mac en la tele, o envía vídeo y audio.
+
+## Instalar en la tele con Downloader
+
+En la app **Downloader** escribe esta URL (siempre apunta a la última versión):
+
+```
+https://github.com/iimarques/ramos-airplay/releases/latest/download/ramos-airplay.apk
+```
+
+## Créditos y licencia
+
+RAMOS AIR PLAY es una versión modificada de [android-airplay-server](https://github.com/jqssun/android-airplay-server) de jqssun, basada en [UxPlay](https://github.com/FDH2/UxPlay). Se distribuye bajo la misma licencia GPL-3.0 (ver `LICENSE`).
+
+Cambios respecto al original: nombre y banner propios, nombre AirPlay por defecto "RAMOS AIR PLAY", nombre en grande en la pantalla principal e identificador de app distinto (`io.github.iimarques.ramosairplay`).
+
+---
+
 # AirPlay Receiver for Android
 
 [![Stars](https://img.shields.io/github/stars/jqssun/android-airplay-server)](https://github.com/jqssun/android-airplay-server)

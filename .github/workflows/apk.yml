@@ -11,6 +11,9 @@ on:
       - "v*.*.*"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -36,15 +39,15 @@ jobs:
           echo ${{ secrets.STORE }} | base64 -d > upload.jks
           echo ${{ secrets.LOCAL }} | base64 -d > local.properties
           chmod +x ./gradlew;
-          ./gradlew assembleRelease bundleRelease --stacktrace
+          ./gradlew assembleRelease --stacktrace
+          cp ${{ env.main_project_module }}/build/outputs/apk/release/app-release.apk ramos-airplay.apk
           rm upload.jks local.properties
 
       - name: Publish (GitHub)
         uses: softprops/action-gh-release@v3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          name: v${{ env.version }}
+          name: RAMOS AIR PLAY v${{ env.version }}
           tag_name: v${{ env.version }}
-          files: |
-            ${{ env.main_project_module }}/build/outputs/apk/release/app-release.apk
-            ${{ env.main_project_module }}/build/outputs/bundle/release/app-release.aab
+          make_latest: true
+          files: ramos-airplay.apk
