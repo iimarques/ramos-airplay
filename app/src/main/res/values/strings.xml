@@ -5,200 +5,200 @@
     <!-- Notification -->
     <string name="notification_channel">RAMOS AIR PLAY</string>
     <string name="notification_title">RAMOS AIR PLAY activo</string>
-    <string name="notification_text">Accepting AirPlay connections</string>
-    <string name="notification_pin_title">AirPlay PIN Required</string>
+    <string name="notification_text">Aceptando conexiones AirPlay</string>
+    <string name="notification_pin_title">Se necesita PIN de AirPlay</string>
     <string name="notification_pin_text">PIN: %1$s</string>
-    <string name="stop_service">Stop</string>
+    <string name="stop_service">Detener</string>
 
     <!-- Tabs -->
-    <string name="tab_overview">Overview</string>
-    <string name="tab_logs">Logs</string>
-    <string name="tab_settings">Settings</string>
+    <string name="tab_overview">Inicio</string>
+    <string name="tab_logs">Registros</string>
+    <string name="tab_settings">Ajustes</string>
 
     <!-- Overview -->
-    <string name="server_stopped">Server stopped</string>
-    <string name="waiting_for_connection">Waiting for connection...</string>
-    <string name="waiting_for_playback">Press start on the sender...</string>
-    <string name="error_starting_server">Error starting server</string>
-    <string name="connected_count">%d connected</string>
+    <string name="server_stopped">Servidor detenido</string>
+    <string name="waiting_for_connection">Esperando conexión…</string>
+    <string name="waiting_for_playback">Pulsa reproducir en el dispositivo que envía…</string>
+    <string name="error_starting_server">Error al iniciar el servidor</string>
+    <string name="connected_count">%d conectados</string>
     <string name="error_label">Error</string>
-    <string name="stopped_label">Stopped</string>
-    <string name="btn_start">Start</string>
-    <string name="btn_stop">Stop</string>
-    <string name="btn_allow">Allow</string>
-    <string name="btn_open_settings">Open settings</string>
-    <string name="local_network_label">Nearby devices access needed</string>
-    <string name="local_network_desc">Allow access to nearby devices so AirPlay devices can find and connect to this device</string>
-    <string name="unknown_track">Unknown</string>
+    <string name="stopped_label">Detenido</string>
+    <string name="btn_start">Iniciar</string>
+    <string name="btn_stop">Detener</string>
+    <string name="btn_allow">Permitir</string>
+    <string name="btn_open_settings">Abrir ajustes</string>
+    <string name="local_network_label">Se necesita acceso a dispositivos cercanos</string>
+    <string name="local_network_desc">Permite el acceso a dispositivos cercanos para que los dispositivos AirPlay puedan encontrar y conectarse a esta tele</string>
+    <string name="unknown_track">Desconocido</string>
 
     <!-- Content descriptions -->
-    <string name="cd_pip">Picture-in-Picture</string>
-    <string name="cd_fullscreen">Fullscreen</string>
-    <string name="cd_exit_fullscreen">Exit fullscreen</string>
-    <string name="cd_cover_art">Cover art</string>
-    <string name="cd_play_pause">Play/Pause</string>
-    <string name="cd_rewind">Rewind</string>
-    <string name="cd_fast_forward">Fast forward</string>
-    <string name="volume_server">Receiver volume</string>
-    <string name="volume_client">Sender volume</string>
+    <string name="cd_pip">Imagen en imagen</string>
+    <string name="cd_fullscreen">Pantalla completa</string>
+    <string name="cd_exit_fullscreen">Salir de pantalla completa</string>
+    <string name="cd_cover_art">Carátula</string>
+    <string name="cd_play_pause">Reproducir/Pausar</string>
+    <string name="cd_rewind">Retroceder</string>
+    <string name="cd_fast_forward">Avanzar</string>
+    <string name="volume_server">Volumen de la tele</string>
+    <string name="volume_client">Volumen del emisor</string>
     <string name="volume_value">%1$d%%</string>
-    <string name="cd_download">Download video</string>
-    <string name="cd_cancel_download">Cancel download</string>
+    <string name="cd_download">Descargar vídeo</string>
+    <string name="cd_cancel_download">Cancelar descarga</string>
 
     <!-- Video download -->
-    <string name="download_saved">Saved to %1$s</string>
-    <string name="download_failed">Download failed</string>
+    <string name="download_saved">Guardado en %1$s</string>
+    <string name="download_failed">Error en la descarga</string>
 
     <!-- Player gestures -->
-    <string name="gesture_seek_seconds">%1$d seconds</string>
+    <string name="gesture_seek_seconds">%1$d segundos</string>
     <string name="seconds_short">%1$ds</string>
-    <string name="select_playback_speed">Playback speed</string>
-    <string name="cd_reset_speed">Reset speed</string>
-    <string name="skip_silence">Skip silence</string>
+    <string name="select_playback_speed">Velocidad de reproducción</string>
+    <string name="cd_reset_speed">Restablecer velocidad</string>
+    <string name="skip_silence">Saltar silencios</string>
 
     <!-- Player controls -->
-    <string name="cd_back">Back</string>
-    <string name="cd_copy_url">Copy video URL</string>
-    <string name="cd_rotate">Rotate screen</string>
-    <string name="cd_lock_controls">Lock controls</string>
-    <string name="cd_unlock_controls">Unlock controls</string>
-    <string name="scale_best_fit">Best fit</string>
-    <string name="scale_stretch">Stretch</string>
-    <string name="scale_crop">Crop</string>
+    <string name="cd_back">Atrás</string>
+    <string name="cd_copy_url">Copiar URL del vídeo</string>
+    <string name="cd_rotate">Girar pantalla</string>
+    <string name="cd_lock_controls">Bloquear controles</string>
+    <string name="cd_unlock_controls">Desbloquear controles</string>
+    <string name="scale_best_fit">Ajustar</string>
+    <string name="scale_stretch">Estirar</string>
+    <string name="scale_crop">Recortar</string>
     <string name="scale_hundred_percent">100%</string>
 
     <!-- Dialogs -->
-    <string name="dialog_pin_title">AirPlay PIN</string>
-    <string name="btn_ok">OK</string>
+    <string name="dialog_pin_title">PIN de AirPlay</string>
+    <string name="btn_ok">Aceptar</string>
 
     <!-- Logs screen -->
-    <string name="btn_export">Export</string>
-    <string name="btn_clear">Clear</string>
-    <string name="export_logs_chooser_title">Export logs</string>
+    <string name="btn_export">Exportar</string>
+    <string name="btn_clear">Borrar</string>
+    <string name="export_logs_chooser_title">Exportar registros</string>
 
     <!-- Settings sections -->
-    <string name="section_server">Server</string>
-    <string name="section_connection">Connection</string>
-    <string name="section_display">Display</string>
-    <string name="section_decode">Decode</string>
-    <string name="section_developer">Developer</string>
+    <string name="section_server">Servidor</string>
+    <string name="section_connection">Conexión</string>
+    <string name="section_display">Pantalla</string>
+    <string name="section_decode">Decodificación</string>
+    <string name="section_developer">Desarrollador</string>
 
     <!-- Settings: Server -->
-    <string name="setting_server_name">Server name</string>
-    <string name="setting_server_port">Server port</string>
-    <string name="setting_auto_start">Start server automatically</string>
-    <string name="setting_auto_start_desc">Start the AirPlay server when the app launches</string>
-    <string name="setting_boot_auto_start">Start server at boot</string>
-    <string name="setting_boot_auto_start_desc">Start the AirPlay server when the device starts</string>
-    <string name="setting_run_in_background">Run in background</string>
-    <string name="setting_run_in_background_desc">Keep the server running after leaving the app</string>
+    <string name="setting_server_name">Nombre del servidor</string>
+    <string name="setting_server_port">Puerto del servidor</string>
+    <string name="setting_auto_start">Iniciar servidor automáticamente</string>
+    <string name="setting_auto_start_desc">Inicia el servidor AirPlay al abrir la app</string>
+    <string name="setting_boot_auto_start">Iniciar servidor al encender</string>
+    <string name="setting_boot_auto_start_desc">Inicia el servidor AirPlay cuando se enciende la tele</string>
+    <string name="setting_run_in_background">Funcionar en segundo plano</string>
+    <string name="setting_run_in_background_desc">Mantiene el servidor activo al salir de la app</string>
 
     <!-- Settings: Connection -->
-    <string name="setting_require_pin">Require PIN (Beta)</string>
-    <string name="setting_require_pin_desc">Require 4-digit PIN for each new connection</string>
-    <string name="setting_allow_new_conn">Allow new connections</string>
-    <string name="setting_allow_new_conn_desc">Drop current sender when a new one connects</string>
+    <string name="setting_require_pin">Pedir PIN (beta)</string>
+    <string name="setting_require_pin_desc">Pide un PIN de 4 cifras en cada conexión nueva</string>
+    <string name="setting_allow_new_conn">Permitir conexiones nuevas</string>
+    <string name="setting_allow_new_conn_desc">Desconecta al emisor actual cuando se conecta otro</string>
 
     <!-- Settings: Display -->
-    <string name="setting_idle_preview">Idle screen preview</string>
-    <string name="setting_idle_preview_desc">Show video surface while waiting for a connection</string>
-    <string name="setting_auto_fullscreen">Enter fullscreen automatically</string>
-    <string name="setting_auto_fullscreen_desc">Enter fullscreen when a sender connects</string>
-    <string name="setting_keep_screen_on">Keep screen on</string>
-    <string name="setting_keep_screen_on_desc">Prevent sleeping while a sender is connected</string>
-    <string name="setting_advertise_video">Advertise AirPlay video support</string>
-    <string name="setting_advertise_video_desc">When off, videos are cast as audio only streams</string>
-    <string name="setting_advertise_mirroring">Advertise AirPlay mirroring support</string>
-    <string name="setting_advertise_mirroring_desc">When off, the device is hidden from mirroring</string>
-    <string name="setting_advertise_audio">Advertise AirPlay audio support</string>
-    <string name="setting_advertise_audio_desc">When off, the device can only be used for mirroring and will be hidden from media players</string>
-    <string name="setting_alac">Advertise ALAC codec</string>
-    <string name="setting_alac_desc">Offer ALAC in the mDNS record; used for music streaming</string>
-    <string name="setting_aac">Advertise AAC codec</string>
-    <string name="setting_aac_desc">Offer AAC-ELD/AAC-LC in the mDNS record; used for screen mirroring audio</string>
-    <string name="setting_launch_on_connect">Open this application on connect</string>
-    <string name="setting_launch_on_connect_desc">Show the screen when a sender connects</string>
-    <string name="setting_launch_on_connect_no_permission">Tap to grant Display over other apps permission</string>
-    <string name="setting_discovery">Discoverable over</string>
-    <string name="setting_discovery_all_desc">Advertise on all usable interfaces. Uses NsdManager.</string>
-    <string name="setting_discovery_usb_desc">Only advertise over USB tethering to enforce wired connection. Uses custom mDNS responder.</string>
-    <string name="chip_all_networks">All networks</string>
-    <string name="chip_usb_only">USB only</string>
-    <string name="setting_resolution">Resolution</string>
-    <string name="setting_resolution_desc">Video resolution advertised to senders</string>
-    <string name="setting_resolution_placeholder">[W]x[H]</string>
-    <string name="setting_resolution_width">Width</string>
-    <string name="setting_resolution_height">Height</string>
-    <string name="setting_max_fps">Maximum FPS</string>
-    <string name="setting_max_fps_desc">Maximum frame rate advertised to senders</string>
+    <string name="setting_idle_preview">Vista previa en espera</string>
+    <string name="setting_idle_preview_desc">Muestra la superficie de vídeo mientras espera conexión</string>
+    <string name="setting_auto_fullscreen">Pantalla completa automática</string>
+    <string name="setting_auto_fullscreen_desc">Pasa a pantalla completa cuando se conecta un emisor</string>
+    <string name="setting_keep_screen_on">Mantener pantalla encendida</string>
+    <string name="setting_keep_screen_on_desc">Evita que la tele entre en reposo mientras hay un emisor conectado</string>
+    <string name="setting_advertise_video">Anunciar soporte de vídeo AirPlay</string>
+    <string name="setting_advertise_video_desc">Si está desactivado, los vídeos se envían solo como audio</string>
+    <string name="setting_advertise_mirroring">Anunciar soporte de duplicar pantalla</string>
+    <string name="setting_advertise_mirroring_desc">Si está desactivado, la tele no aparece en Duplicar pantalla</string>
+    <string name="setting_advertise_audio">Anunciar soporte de audio AirPlay</string>
+    <string name="setting_advertise_audio_desc">Si está desactivado, la tele solo sirve para duplicar pantalla y no aparece en los reproductores de música</string>
+    <string name="setting_alac">Anunciar códec ALAC</string>
+    <string name="setting_alac_desc">Ofrece ALAC en el registro mDNS; se usa para enviar música</string>
+    <string name="setting_aac">Anunciar códec AAC</string>
+    <string name="setting_aac_desc">Ofrece AAC-ELD/AAC-LC en el registro mDNS; se usa para el audio al duplicar pantalla</string>
+    <string name="setting_launch_on_connect">Abrir esta app al conectar</string>
+    <string name="setting_launch_on_connect_desc">Muestra la pantalla cuando se conecta un emisor</string>
+    <string name="setting_launch_on_connect_no_permission">Pulsa para conceder el permiso de mostrar sobre otras apps</string>
+    <string name="setting_discovery">Visible a través de</string>
+    <string name="setting_discovery_all_desc">Se anuncia en todas las interfaces disponibles. Usa NsdManager.</string>
+    <string name="setting_discovery_usb_desc">Solo se anuncia por anclaje USB para forzar conexión por cable. Usa un servicio mDNS propio.</string>
+    <string name="chip_all_networks">Todas las redes</string>
+    <string name="chip_usb_only">Solo USB</string>
+    <string name="setting_resolution">Resolución</string>
+    <string name="setting_resolution_desc">Resolución de vídeo que se anuncia a los emisores</string>
+    <string name="setting_resolution_placeholder">[Ancho]x[Alto]</string>
+    <string name="setting_resolution_width">Ancho</string>
+    <string name="setting_resolution_height">Alto</string>
+    <string name="setting_max_fps">FPS máximos</string>
+    <string name="setting_max_fps_desc">Fotogramas por segundo máximos que se anuncian a los emisores</string>
     <string name="setting_max_fps_placeholder">FPS</string>
-    <string name="setting_overscanned">Overscanned</string>
-    <string name="setting_overscanned_desc">Add pixel boundary for full-screen overscan displays</string>
-    <string name="chip_custom">Custom</string>
-    <string name="chip_device_portrait">Portrait</string>
-    <string name="chip_device_landscape">Landscape</string>
+    <string name="setting_overscanned">Sobrebarrido (overscan)</string>
+    <string name="setting_overscanned_desc">Añade un margen para pantallas que recortan los bordes</string>
+    <string name="chip_custom">Personalizado</string>
+    <string name="chip_device_portrait">Vertical</string>
+    <string name="chip_device_landscape">Horizontal</string>
 
     <!-- Settings: Decode -->
     <string name="setting_h265">H.265 (HEVC)</string>
-    <string name="setting_h265_desc">Auto only uses H.265 decoders known to work</string>
+    <string name="setting_h265_desc">En automático solo se usan decodificadores H.265 que se sabe que funcionan</string>
     <string name="setting_enforce_sdr">MediaFormat.KEY_COLOR_TRANSFER</string>
-    <string name="setting_enforce_sdr_desc">Tag video as limited SDR; disable to allow HDR sources to pass through</string>
-    <string name="setting_sw_alac">Force software ALAC decoder</string>
-    <string name="setting_sw_alac_desc">Always use software ALAC decoder instead of system decoder, may affect latency</string>
-    <string name="setting_sw_aac">Force software AAC decoder</string>
-    <string name="setting_sw_aac_desc">Always use software AAC decoder instead of system decoder, may affect latency</string>
-    <string name="setting_sync_client_volume">Sync sender volume</string>
-    <string name="setting_sync_client_volume_desc">Use sender volume for receiver volume automatically</string>
+    <string name="setting_enforce_sdr_desc">Marca el vídeo como SDR limitado; desactívalo para dejar pasar HDR</string>
+    <string name="setting_sw_alac">Forzar decodificador ALAC por software</string>
+    <string name="setting_sw_alac_desc">Usa siempre el decodificador ALAC por software en lugar del del sistema; puede afectar a la latencia</string>
+    <string name="setting_sw_aac">Forzar decodificador AAC por software</string>
+    <string name="setting_sw_aac_desc">Usa siempre el decodificador AAC por software en lugar del del sistema; puede afectar a la latencia</string>
+    <string name="setting_sync_client_volume">Sincronizar volumen del emisor</string>
+    <string name="setting_sync_client_volume_desc">Usa automáticamente el volumen del emisor como volumen de la tele</string>
 
     <!-- Settings: Developer -->
-    <string name="setting_developer_options">Developer options</string>
-    <string name="setting_developer_options_desc">Show options for advanced users</string>
+    <string name="setting_developer_options">Opciones de desarrollador</string>
+    <string name="setting_developer_options_desc">Muestra opciones para usuarios avanzados</string>
     <string name="setting_key_allow_frame_drop">MediaFormat.KEY_ALLOW_FRAME_DROP</string>
-    <string name="setting_key_allow_frame_drop_desc">Allow video decoders to drop frames internally to keep up on Android 10+</string>
+    <string name="setting_key_allow_frame_drop_desc">Permite que los decodificadores de vídeo descarten fotogramas para no quedarse atrás (Android 10+)</string>
     <string name="setting_realtime_decoder_priority">MediaFormat.KEY_PRIORITY</string>
-    <string name="setting_realtime_decoder_priority_desc">Request real-time scheduling for audio decoder</string>
+    <string name="setting_realtime_decoder_priority_desc">Pide prioridad en tiempo real para el decodificador de audio</string>
     <string name="setting_operating_rate">MediaFormat.KEY_OPERATING_RATE</string>
-    <string name="setting_operating_rate_desc">Request maximum operating rate from decoder</string>
+    <string name="setting_operating_rate_desc">Pide la máxima velocidad de funcionamiento al decodificador</string>
     <string name="chip_auto">Auto</string>
-    <string name="chip_on">On</string>
-    <string name="chip_off">Off</string>
-    <string name="setting_low_latency">Low latency</string>
-    <string name="setting_low_latency_desc">Use low-latency audio decoding for output; this uses more power and CPU</string>
-    <string name="setting_scheduled_output_buffer_release">Aligned frame pacing</string>
-    <string name="setting_scheduled_output_buffer_release_desc">Schedule each decoded frame to the VSYNC matching its presentation timestamp</string>
-    <string name="setting_audio_delay">Override audio delay</string>
-    <string name="setting_audio_delay_desc">Set a custom audio latency reported to sender</string>
+    <string name="chip_on">Sí</string>
+    <string name="chip_off">No</string>
+    <string name="setting_low_latency">Baja latencia</string>
+    <string name="setting_low_latency_desc">Decodifica el audio con baja latencia; consume más energía y CPU</string>
+    <string name="setting_scheduled_output_buffer_release">Sincronizar fotogramas</string>
+    <string name="setting_scheduled_output_buffer_release_desc">Programa cada fotograma decodificado para el refresco de pantalla que corresponde a su marca de tiempo</string>
+    <string name="setting_audio_delay">Ajustar retardo de audio</string>
+    <string name="setting_audio_delay_desc">Indica al emisor una latencia de audio personalizada</string>
     <string name="audio_delay_value">%dms</string>
-    <string name="setting_audio_auto_buffer">Automatic software audio buffer size</string>
-    <string name="setting_audio_auto_buffer_desc">Adaptively tune the software audio buffer according to network conditions and device performance; slider adjusts how much jitter the buffer can absorb</string>
+    <string name="setting_audio_auto_buffer">Búfer de audio automático</string>
+    <string name="setting_audio_auto_buffer_desc">Ajusta el búfer de audio según la red y el rendimiento de la tele; el control indica cuántos cortes puede absorber</string>
     <string name="audio_adaptive_value">%1$d%% (%2$s)</string>
     <string-array name="audio_adaptive_step_names">
-        <item>Lowest Latency</item>
-        <item>Lower Latency</item>
-        <item>Balanced</item>
-        <item>Better Stability</item>
-        <item>Best Stability</item>
+        <item>Mínima latencia</item>
+        <item>Menos latencia</item>
+        <item>Equilibrado</item>
+        <item>Más estable</item>
+        <item>Máxima estabilidad</item>
     </string-array>
-    <string name="setting_audio_cushion_ms">Software audio buffer (ms)</string>
-    <string name="setting_audio_cushion_ms_desc">Buffer to absorb network and decoder jitter: shorter duration means lower latency; longer duration means fewer glitches</string>
-    <string name="setting_oboe_buffer_frames">Hardware output buffer (frames)</string>
-    <string name="setting_oboe_buffer_frames_desc">Stream buffer between this app and the audio device to absorb CPU scheduling jitter only. Keep at 0 for automatic sizing.</string>
-    <string name="setting_debug_overlay">Show debug overlay</string>
-    <string name="setting_debug_overlay_desc">Overlay stream stats on video: codec, FPS, bitrate, jitter, frames, drops</string>
-    <string name="setting_benchmark_log">Enable debug logging</string>
-    <string name="setting_benchmark_log_desc">Log stream stats to logcat: codec, FPS, bitrate, jitter, frames, drops</string>
+    <string name="setting_audio_cushion_ms">Búfer de audio por software (ms)</string>
+    <string name="setting_audio_cushion_ms_desc">Búfer para absorber cortes de red y del decodificador: más corto, menos retardo; más largo, menos cortes</string>
+    <string name="setting_oboe_buffer_frames">Búfer de salida de hardware (fotogramas)</string>
+    <string name="setting_oboe_buffer_frames_desc">Búfer entre esta app y el dispositivo de audio; solo absorbe variaciones de la CPU. Déjalo en 0 para ajuste automático.</string>
+    <string name="setting_debug_overlay">Mostrar datos de depuración</string>
+    <string name="setting_debug_overlay_desc">Muestra sobre el vídeo: códec, FPS, tasa de bits, variación, fotogramas y pérdidas</string>
+    <string name="setting_benchmark_log">Activar registro de depuración</string>
+    <string name="setting_benchmark_log_desc">Escribe en logcat: códec, FPS, tasa de bits, variación, fotogramas y pérdidas</string>
 
     <!-- Debug overlay -->
-    <string name="debug_section_video">Video</string>
+    <string name="debug_section_video">Vídeo</string>
     <string name="debug_section_audio">Audio</string>
-    <string name="debug_section_network">Network</string>
+    <string name="debug_section_network">Red</string>
     <string name="debug_video">%1$s %2$s</string>
-    <string name="debug_fps_bitrate">FPS: %1$d  Bitrate: %2$s</string>
-    <string name="debug_frames_drops">Frames: %1$d  Drops: %2$d</string>
-    <string name="debug_jitter">Jitter: %1$s</string>
-    <string name="debug_audio">%1$s  Receiver: %2$d%%  Sender: %3$d%%</string>
-    <string name="debug_audio_buffer">Buffer: %1$d ms (tgt: %2$d ms)</string>
-    <string name="debug_audio_glitch">Glitch: trim=%1$d drop=%2$d sil=%3$d ur=%4$d xrun=%5$d</string>
-    <string name="debug_audio_decode">Decode: %1$s</string>
-    <string name="debug_clients">Senders: %1$d</string>
+    <string name="debug_fps_bitrate">FPS: %1$d  Tasa: %2$s</string>
+    <string name="debug_frames_drops">Fotogramas: %1$d  Perdidos: %2$d</string>
+    <string name="debug_jitter">Variación: %1$s</string>
+    <string name="debug_audio">%1$s  Tele: %2$d%%  Emisor: %3$d%%</string>
+    <string name="debug_audio_buffer">Búfer: %1$d ms (obj.: %2$d ms)</string>
+    <string name="debug_audio_glitch">Cortes: trim=%1$d drop=%2$d sil=%3$d ur=%4$d xrun=%5$d</string>
+    <string name="debug_audio_decode">Decodificación: %1$s</string>
+    <string name="debug_clients">Emisores: %1$d</string>
 </resources>
