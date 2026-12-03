@@ -635,24 +635,40 @@ private fun OverviewContent(
                     video()
                 }
                 if (state != ServerState.RUNNING || connections == 0) {
+                    BoxWithConstraints(contentAlignment = Alignment.Center) {
+                    // RAMOS AIR PLAY: el nombre se encoge para que siempre quepa
+                    // en una línea junto con el icono y el estado.
+                    val compact = maxHeight < 300.dp
+                    val iconSize = if (compact) 40.dp else 64.dp
+                    val gap = if (compact) 8.dp else 24.dp
+                    val reserved = gap + iconSize + 12.dp + 56.dp
+                    val fontScale = androidx.compose.ui.platform.LocalDensity.current.fontScale
+                    // ~8.4dp de ancho por cada sp en "RAMOS AIR PLAY" con peso Black
+                    val byWidth = (maxWidth - 48.dp).value / 8.4f
+                    val byHeight = (maxHeight - reserved).value / 1.3f
+                    val titleSp = (minOf(57f, byWidth, byHeight) / fontScale).coerceAtLeast(18f)
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         Text(
                             text = stringResource(R.string.app_name),
-                            style = MaterialTheme.typography.displayLarge,
+                            style = MaterialTheme.typography.displayLarge.copy(
+                                fontSize = androidx.compose.ui.unit.TextUnit(titleSp, androidx.compose.ui.unit.TextUnitType.Sp),
+                                lineHeight = androidx.compose.ui.unit.TextUnit(titleSp * 1.15f, androidx.compose.ui.unit.TextUnitType.Sp)
+                            ),
                             fontWeight = FontWeight.Black,
-                            color = MaterialTheme.colorScheme.primary,
+                            color = RamosBlue,
                             textAlign = TextAlign.Center,
-                            maxLines = 2,
+                            maxLines = 1,
+                            softWrap = false,
                             modifier = Modifier.padding(horizontal = 24.dp)
                         )
-                        Spacer(Modifier.height(24.dp))
+                        Spacer(Modifier.height(gap))
                         Icon(
                             imageVector = if (connections > 0) Icons.Default.CastConnected else Icons.Default.Cast,
                             contentDescription = null,
-                            modifier = Modifier.size(64.dp),
+                            modifier = Modifier.size(iconSize),
                             tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.5f)
                         )
-                        Spacer(Modifier.height(12.dp))
+                        Spacer(Modifier.height(if (compact) 6.dp else 12.dp))
                         Text(
                             text = if (grant) stringResource(R.string.local_network_desc) else when (state) {
                                 ServerState.STOPPED -> stringResource(R.string.server_stopped)
@@ -664,6 +680,7 @@ private fun OverviewContent(
                             textAlign = TextAlign.Center,
                             modifier = Modifier.padding(horizontal = 24.dp)
                         )
+                    }
                     }
                 } else if (connecting) {
                     Text(
@@ -1124,3 +1141,6 @@ private fun debugOverlaySections(context: Context, info: DebugInfo): List<DebugS
 private fun formatDecode(meanUs: Int, maxUs: Int, held: Int, errors: Int): String =
     (if (meanUs == 0) "held=$held"
     else "%.1f/%.1f ms held=%d".format(meanUs / 1000.0, maxUs / 1000.0, held)) + " errs=$errors"
+
+// Azul de RAMOS AIR PLAY (el mismo del banner de la tele)
+private val RamosBlue = Color(0xFF3B82F6)
